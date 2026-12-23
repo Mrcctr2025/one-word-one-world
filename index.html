@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>一字一世界 · One Word One World</title>
+<meta name="description" content="让每一个汉字都有生命。一款面向儿童和中文学习者的汉字学习应用。">
+<style>
+:root{--paper:#f6f2e9;--ink:#252c27;--green:#3c5a48;--red:#a64d43;--muted:#69726a;--line:#deded2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1060px;margin:auto;padding:0 28px}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:84px;border-bottom:1px solid var(--line)}
+.brand{font-size:20px;font-weight:700;color:var(--ink);text-decoration:none}
+a{color:var(--green);text-underline-offset:4px}a:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.hero{display:grid;grid-template-columns: minmax(0,1.3fr) minmax(0,.7fr);gap:52px;align-items:center;padding:80px 0 64px}
+h1{font-size:clamp(44px,7vw,72px);line-height:1.15;letter-spacing:-.04em;margin:0;font-weight:650}
+.english{font-size:clamp(13px,2vw,18px);letter-spacing:.16em;color:var(--muted);margin:14px 0 26px}
+.tagline{font-size:clamp(22px,3vw,30px);color:var(--red);margin:0 0 16px}
+.intro{font-size:18px;max-width:520px;color:var(--muted)}
+.status{color:var(--green);margin-top:24px;padding-top:16px;border-top:1px solid var(--line);font-size:15px}
+.logo{display:block;width:100%;max-width:350px;height:auto;aspect-ratio:1;object-fit:contain;justify-self:center;border-radius:20px}
+h2{font-size:27px;font-weight:650;margin:0 0 20px}
+.features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-bottom:56px}
+.feature{background:#fffcf6;border:1px solid var(--line);border-radius:18px;padding:24px}
+.feature h3{margin:0 0 8px;font-size:19px;color:var(--green)}
+.feature p{margin:0;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:24px 0 36px;color:var(--muted);font-size:14px}
+footer p{margin:6px 0}
+@media(max-width:680px){.wrap{padding:0 20px}.hero{grid-template-columns:1fr;gap:26px;padding:42px 0}.logo{grid-row:1;max-width:160px;justify-self:start}.features{grid-template-columns:1fr;gap:10px}header .wrap{min-height:70px}.english{margin:10px 0 18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="./">一字一世界</a><a href="mailto:onewordoneworld2026@gmail.com">联系我们</a></div></header>
+<main class="wrap">
+<section class="hero">
+<div>
+<h1>一字一世界</h1>
+<p class="english" lang="en">ONE WORD ONE WORLD</p>
+<p class="tagline">让每一个汉字都有生命。</p>
+<p class="intro">一款面向儿童及中文学习者的汉字学习应用。从认字、读音、书写到词语与例句，循序渐进地探索汉字世界。</p>
+<p class="status">Android · Windows　｜　首个正式发行版本准备中</p>
+</div>
+<img class="logo" src="logo.png" width="350" height="350" alt="一字一世界水墨太极品牌标志">
+</section>
+<section aria-labelledby="features-title">
+<h2 id="features-title">汉字学习馆</h2>
+<div class="features">
+<article class="feature"><h3>350个基础汉字</h3><p>34个主题单元，从生活常用字开始学习。</p></article>
+<article class="feature"><h3>拼音与注音</h3><p>支持简繁字形、拼音、注音及相关读音学习。</p></article>
+<article class="feature"><h3>书写与复习</h3><p>笔顺动画、临摹、默写和记忆评价，帮助建立学习习惯。</p></article>
+</div>
+</section>
+</main>
+<footer><div class="wrap">
+<p>开发者：Jun Chen</p>
+<p><a href="mailto:onewordoneworld2026@gmail.com">onewordoneworld2026@gmail.com</a></p>
+<p>© 一字一世界 · One Word One World</p>
+</div></footer>
+</body>
+</html>
